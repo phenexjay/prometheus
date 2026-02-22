@@ -1,0 +1,11 @@
+{
+    "name": "prometheus/app",
+    "description": "Minimal PHP MVC project",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
